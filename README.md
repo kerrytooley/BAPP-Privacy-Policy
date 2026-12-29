@@ -2,9 +2,10 @@
 
 Static privacy policy site for BAPP. No dependencies or build step are required.
 
-The homepage (`index.html`) is copied from
-[BAPP's privacy policy](https://github.com/kerrytooley/BAPP/blob/main/privacy-policy.html/privacy-policy.html).
-Keep its policy text in sync with that source when the policy changes.
+This repository is the source of truth for BAPP's privacy policy. The homepage
+(`index.html`) is the policy itself: edit it here when the policy changes. The
+BAPP app links to the published page. The older copy in the BAPP repository
+(`privacy-policy.html/`) is out of date and is being removed; don't edit it.
 
 ## Publish on GitHub Pages
 
